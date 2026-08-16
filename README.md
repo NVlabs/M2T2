@@ -20,7 +20,7 @@ If you find our work useful, please consider citing our paper:
 ## Installation
 1. Create and activate conda environment
 ```bash
-conda env create -n m2t2 python=3.10
+conda create -n m2t2 python=3.10
 conda activate m2t2
 ```
 2. Install CUDA. Replace `11.7.0` with the CUDA version compatible with your nvidia driver. You can check your CUDA version using `nvidia-smi`.
